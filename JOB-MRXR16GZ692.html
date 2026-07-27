@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web App</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden; /* Prevents scrolling on the main body */
+        }
+        
+        .iframe-container {
+            width: 100%;
+            height: 100%;
+            /* Pushes the container up to hide the Google banner */
+            margin-top: -36px; 
+        }
+        
+        iframe {
+            width: 100%;
+            /* Compensates for the upward shift so the bottom isn't cut off */
+            height: calc(100% + 36px); 
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="iframe-container">
+        <!-- Paste your Google Apps Script Web App URL below -->
+        <iframe src="https://script.google.com/macros/s/AKfycbwY89KK5Q-wz1LD7JFvcOY6ejUwWz3b67zUJPiW85Rg_DzOF0I4R6SqaeU2vX5abviU/exec?page=apply&job=JOB-MRXR16GZ692"></iframe>
+    </div>
+
+</body>
+</html>
